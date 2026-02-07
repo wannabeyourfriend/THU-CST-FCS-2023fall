@@ -1,17 +1,60 @@
-# THU-CST-FCS-2023fall 计算机科学基础
+# THU-CST-FCS-2023fall - Fundamentals of Computer Science
 
-贵系开设的通识课，课程内容很广，基本上是对计算机科学的一个总体介绍。感觉是上的通识课里面非常serious的一门了，基本相当与计算机科学导论课。课程内容不错，但是笔者上这门课的时候没有编程语言基础，英语阅读能力也不好，期末考的很烂（全英文试卷，题量很大，比平时作业和样卷都更难，会考一些经典的算法比如DFS，BFS等等，还会涉及一些x86汇编的基础知识）。平时作业一定要重视，占比大而且特别容易扣分。
+This is a general education course offered by the Department of Computer Science and Technology at Tsinghua University. The course covers a broad range of topics, providing a comprehensive introduction to computer science. It's one of the most serious general education courses available, equivalent to an introductory computer science course.
 
-### 清华大学学生纪律处分管理规定实施细则
+## Course Overview
 
-#### 第六章　学术不端、违反学习纪律的行为与处分
+The course content is excellent and well-structured. However, please note:
 
-第二十一条 有下列违反课程学习纪律情形之一的，给予警告以上、留校察看以下处分：
+- **No programming background is required** - but having some experience will help
+- **English reading proficiency is important** - course materials are in English
+- **Final exam format**: All-English paper with large volume of questions
+- **Exam difficulty**: More challenging than regular assignments and sample exams
+- **Topics covered**: Classic algorithms (DFS, BFS, etc.) and x86 assembly basics
+- **Assignments**: Carry significant weight in grading and strict grading criteria
 
-（一）课程作业抄袭严重的；
+## Academic Integrity Policy
 
-（二）实验报告抄袭严重或者篡改实验数据的；
+### Tsinghua University Student Disciplinary Regulations
 
-（三）期中、期末课程论文抄袭严重的；
+#### Chapter 6: Academic Misconduct and Violations of Academic Discipline
 
-（四）在课程学习过程中严重弄虚作假的其他情形。
+**Article 21** Students who commit any of the following violations of course learning discipline shall receive a punishment of warning or higher, but not exceeding disciplinary probation:
+
+1. Serious plagiarism in course assignments
+2. Serious plagiarism in laboratory reports or falsification of experimental data
+3. Serious plagiarism in mid-term or final course papers
+4. Other serious acts of falsification during the learning process
+
+## Repository Contents
+
+This repository contains course materials including:
+
+- Homework assignments (PDF format)
+- Course notes and resources
+- Supplementary learning materials
+
+## Course Structure
+
+The course provides a broad introduction to computer science fundamentals, covering:
+
+- Programming concepts and practices
+- Algorithm design and analysis
+- Computer architecture basics
+- Software development principles
+- Problem-solving methodologies
+
+## Important Notes
+
+- Take homework assignments seriously - they constitute a significant portion of your grade
+- Start assignments early to avoid last-minute issues
+- Practice English technical reading regularly throughout the course
+- Review sample exams thoroughly before the final exam
+
+## License
+
+Please refer to the course syllabus and Tsinghua University policies regarding the use and sharing of course materials.
+
+## Contact
+
+For course-related inquiries, please contact the teaching staff through official channels.
